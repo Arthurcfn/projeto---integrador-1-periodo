@@ -7,7 +7,7 @@ Sistema de cadastro feito em linguagem C, com tema livre escolhido pela equipe. 
 | Arquivo | Descrição |
 |---|---|
 | [`main.c`](main.c) | Código-fonte do sistema. |
-| [`Função Sistema C.drawio.png`](Função%20Sistema%20C.drawio.png) | Fluxograma da função `excluirFilme`: procura o filme pelo código, impede a exclusão se ele estiver alugado e, se não estiver, marca o filme como inativo. |
+| [`Função Excluir Filme.drawio.png`](Função%20Sistema%20C.drawio.png) | Fluxograma da função `excluirFilme`: procura o filme pelo código, impede a exclusão se ele estiver alugado e, se não estiver, marca o filme como inativo. |
 
 ## Menu do sistema
 
