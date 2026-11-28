@@ -1,6 +1,6 @@
 # NutriAção — Projeto Integrador (1º Período ADS)
 
-Sistema de gestão para refeitório corporativo integrado a um banco de alimentos, conectando empresas doadoras a instituições parceiras (ONGs) para reduzir o desperdício e facilitar o controle de refeições (RSVP) e doações.
+Plataforma de Banco de Alimentos que conecta empresas doadoras a instituições parceiras (ONGs), registrando doações, estoque central de produtos e coletas para reduzir o desperdício de alimentos.
 
 🌐 **Acesse o Protótipo Navegável (GitHub Pages):**  
 👉 [https://arthurcfn.github.io/projeto---integrador-1-periodo/](https://arthurcfn.github.io/projeto---integrador-1-periodo/)
@@ -9,7 +9,7 @@ Sistema de gestão para refeitório corporativo integrado a um banco de alimento
 
 ## 📁 Estrutura do Repositório
 
-* **`01-logica-e-algoritmos/`** — Fluxogramas das regras de negócio (coleta de alimentos e controle de estoque).
+* **`01-logica-e-algoritmos/`** — Sistema de cadastro em C (tema livre: locadora de filmes) com fluxograma, e fluxograma do NutriAção (registro de coleta e baixa no estoque).
 * **`02-banco-de-dados/`** — Levantamento de requisitos, modelo conceitual (DER) e modelo lógico normalizado.
 * **`03-front-end/`** — Protótipo estático responsivo em HTML5 e CSS3, relatório técnico e links do Figma.
 * **`04-principios-e-valores/`** — Declaração de propósito, valores éticos e impacto social do projeto.
