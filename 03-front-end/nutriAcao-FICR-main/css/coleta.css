@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f1e3;
+    background-image: url("../images/NutriAção - cadastro - fundo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+header {
+    background-color: #2f5d27;
+    color: #ffffff;
+    text-align: center;
+    padding: 2.5rem 1rem 1.5rem;
+}
+
+h1 {
+    font-size: 1.5rem;
+}
+
+.voltar {
+    display: inline-block;
+    margin-bottom: 0.8rem;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.voltar:hover {
+    text-decoration: underline;
+}
+
+
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem 1rem;
+    flex: 1;
+}
+
+section {
+    background-color: #dcdacd;
+    width: 100%;
+    max-width: 24rem;
+    padding: 1.5rem;
+    border-radius: 1.5rem;
+}
+
+h2 {
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+}
+
+
+
+label {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+select,
+textarea,
+input[type="date"] {
+    display: block;
+    width: 100%;
+    padding: 0.9rem 1rem;
+    margin-bottom: 1.2rem;
+    font-family: inherit;
+    font-size: 1rem;
+    background-color: #dcdacd;
+    border: 1px solid #2f5d27;
+    border-radius: 1rem;
+}
+
+textarea {
+    resize: vertical;
+}
+
+select:focus,
+textarea:focus,
+input:focus {
+    outline: 2px solid #2f5d27;
+}
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1.5rem;
+}
+
+caption {
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: left;
+    margin-bottom: 0.5rem;
+}
+
+th,
+td {
+    padding: 0.6rem 0.3rem;
+    text-align: left;
+    border-bottom: 1px solid #a9a99f;
+}
+
+th {
+    color: #ffffff;
+    background-color: #2f5d27;
+}
+
+th:first-child {
+    border-radius: 0.8rem 0 0 0;
+}
+
+th:last-child {
+    border-radius: 0 0.8rem 0 0;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #e8e6da;
+}
+
+td input {
+    width: 4.5rem;
+    padding: 0.4rem;
+    font-size: 1rem;
+    text-align: center;
+    background-color: #ffffff;
+    border: 1px solid #2f5d27;
+    border-radius: 0.6rem;
+}
+
+
+
+button {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #2f5d27;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #244a1f;
+}
+
+
+
+@media (min-width: 768px) {
+
+    body {
+        background-image: url("../images/NutriAção - computador.jpeg");
+    }
+
+    header {
+        padding: 3rem 2rem 2rem;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    main {
+        padding: 3rem 2rem;
+    }
+
+    section {
+        max-width: 34rem;
+        padding: 2.5rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+        margin-bottom: 2rem;
+    }
+
+    label,
+    caption {
+        font-size: 1.3rem;
+    }
+
+    th,
+    td {
+        padding: 0.8rem 0.6rem;
+        font-size: 1.1rem;
+    }
+
+    td input {
+        width: 6rem;
+    }
+
+    button {
+        padding: 1.1rem;
+        font-size: 1.25rem;
+    }
+}
