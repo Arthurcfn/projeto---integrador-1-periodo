@@ -7,8 +7,11 @@ Implementação das interfaces principais do MVP seguindo a abordagem **Mobile-F
 ## 🔗 Links de Acesso Rápido
 
 * **Aplicação Online (GitHub Pages):** [Abrir Menu de Telas](https://arthurcfn.github.io/projeto---integrador-1-periodo/)
-  * [Tela 1 — Cadastro de Instituição Parceira (ONG)](https://arthurcfn.github.io/projeto---integrador-1-periodo/03-front-end/nutriAcao-FICR-main/html/cadastro.html)
-  * [Tela 2 — Painel do Funcionário (Confirmação de Presença / RSVP)](https://arthurcfn.github.io/projeto---integrador-1-periodo/03-front-end/nutriAcao-FICR-main/html/funcionario.html)
+  * [Tela 1 — Painel Principal (Gestão do Banco de Alimentos)](https://arthurcfn.github.io/projeto---integrador-1-periodo/03-front-end/nutriAcao-FICR-main/html/painel.html)
+  * [Tela 2 — Cadastro de Instituição Parceira (ONG)](https://arthurcfn.github.io/projeto---integrador-1-periodo/03-front-end/nutriAcao-FICR-main/html/cadastro.html)
+  * [Tela 3 — Registrar Coleta](https://arthurcfn.github.io/projeto---integrador-1-periodo/03-front-end/nutriAcao-FICR-main/html/coleta.html)
+
+**Navegação:** o Painel Principal é a página inicial e leva às outras telas; cada tela tem o link "← Início" no cabeçalho. As telas seguem o escopo do documento de banco de dados (tabelas `Instituicao`, `Coleta`, `Produto_Coleta` e `Produto`).
 * **Protótipo no Figma (Baixa e Alta Fidelidade):** [Acessar Projeto no Figma](https://www.figma.com/design/fxc8DQVLIXKm602fXwuCxv/NutriA%C3%A7%C3%A3o---Prot%C3%B3tipo--Baixa-e-Alta-Fidelidade-?node-id=0-1&t=Q7OHqT6WijWR5a8z-1)
 * **Documentação Técnica:** [`Relatorio_HTML_CSS_NutriAcao.pdf`](./Relatorio_HTML_CSS_NutriAcao.pdf)
 
@@ -22,9 +25,11 @@ Implementação das interfaces principais do MVP seguindo a abordagem **Mobile-F
 ├── Relatorio_HTML_CSS_NutriAcao.pdf
 └── nutriAcao-FICR-main/
     ├── html/
+    │   ├── painel.html
     │   ├── cadastro.html
-    │   └── funcionario.html
+    │   └── coleta.html
     ├── css/
+    │   ├── painel.css
     │   ├── cadastro.css
-    │   └── funcionario.css
+    │   └── coleta.css
     └── images/
