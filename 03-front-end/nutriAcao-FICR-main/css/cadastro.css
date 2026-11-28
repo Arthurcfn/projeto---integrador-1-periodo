@@ -30,7 +30,19 @@ header {
 }
 
 h1 {
-    font-size: 1.5rem;      
+    font-size: 1.5rem;
+}
+
+.voltar {
+    display: inline-block;
+    margin-bottom: 0.8rem;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.voltar:hover {
+    text-decoration: underline;
 }
 
 
