@@ -6,7 +6,7 @@ Implementação das interfaces principais do MVP seguindo a abordagem **Mobile-F
 
 ## 🔗 Links de Acesso Rápido
 
-* **Aplicação Online (GitHub Pages):** [Abrir Menu de Telas](https://arthurcfn.github.io/projeto---integrador-1-periodo/)
+* **Aplicação Online (GitHub Pages):** [Abrir o protótipo (Painel Principal)](https://arthurcfn.github.io/projeto---integrador-1-periodo/)
   * [Tela 1 — Painel Principal (Gestão do Banco de Alimentos)](https://arthurcfn.github.io/projeto---integrador-1-periodo/03-front-end/nutriAcao-FICR-main/html/painel.html)
   * [Tela 2 — Cadastro de Instituição Parceira (ONG)](https://arthurcfn.github.io/projeto---integrador-1-periodo/03-front-end/nutriAcao-FICR-main/html/cadastro.html)
   * [Tela 3 — Registrar Coleta](https://arthurcfn.github.io/projeto---integrador-1-periodo/03-front-end/nutriAcao-FICR-main/html/coleta.html)
@@ -33,3 +33,4 @@ Implementação das interfaces principais do MVP seguindo a abordagem **Mobile-F
     │   ├── cadastro.css
     │   └── coleta.css
     └── images/
+```
