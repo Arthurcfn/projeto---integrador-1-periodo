@@ -46,3 +46,16 @@ Sistema de cadastro feito em linguagem C, com tema livre escolhido pela equipe. 
 
 Abrir o `main.c` no **Code::Blocks**, compilar e executar (F9).
 
+
+## Integrantes (Sistema em C)
+
+- Ana Júlia Góes
+- Arthur César França do Nascimento
+- Caio Miguel Martins Alves
+- Gabriel Jose Henrique Ferreira de Lemos
+- Karla Beatriz *(apenas sistema em C)*
+- Maria Eduarda Marques da Silva
+- Paulo Henrique de Gusmão
+- Pedro Vinicius da Silva Feitoza
+
+
